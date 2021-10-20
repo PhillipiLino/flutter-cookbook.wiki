@@ -42,7 +42,7 @@ Caso seu mac seja um M1, será necessário rodar o terminal no modo Rosetta para
 
 # Instalando e configurando o Flutter
 
-1 - Baixar o [Flutter](https://storage.googleapis.com/flutter_infra_release/releases/stable/macos/flutter_macos_2.5.3-stable.zip)
+1 - Baixar o [Flutter](https://flutter.dev/docs/get-started/install)
 
 2 - Extrair para a pasta desejada. Recomendo extrair na pasta do usuário, pois esta pasta extraída será sua base de instalação do Flutter:
 
