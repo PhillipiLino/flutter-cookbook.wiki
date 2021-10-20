@@ -9,3 +9,17 @@ Caso seu mac seja um M1, será necessário rodar o terminal no modo Rosetta para
 
 [Referência](https://osxdaily.com/2020/11/18/how-run-homebrew-x86-terminal-apple-silicon-mac/)
 
+# Instalando Dart
+1 - Instale o Homebrew executando o seguinte comando:
+
+ `/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"`
+
+2 - Execute o seguinte comando para ter acesso ao repositório do dart:
+
+`brew tap dart-lang/dart`
+
+3 - Logo após, execute o comando abaixo para instalar:
+
+`brew install dart`
+
+
