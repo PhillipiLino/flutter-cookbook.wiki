@@ -56,3 +56,17 @@ Caso seu mac seja um M1, será necessário rodar o terminal no modo Rosetta para
 
 `flutter doctor -v`
 
+# Configurando o VSCode
+
+1 - Baixe o [VSCode](https://code.visualstudio.com/Download)
+
+2 - Depois de instalado, abra o VSCode
+
+3 - Vá no menu View > Command Palette (ou cmd + shift+ P)
+
+4 - No campo que aparece, digite `install extensions` e selecione a opção `Extensions: Install Extensions`
+
+5 - Digite `flutter` na busca e instale o plugin do flutter
+
+6 - Após a instalação feche e reabra o VSCode
+
