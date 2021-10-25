@@ -50,7 +50,7 @@ Caso seu mac seja um M1, será necessário rodar o terminal no modo Rosetta para
 
 3 - Adicione o caminho do flutter às suas variáveis de ambiente para ser possível usar os comandos do flutter de qualquer lugar:
 
-`export PATH="$PATH:~/flutter/bin"`
+`export PATH="$PATH:/Users/<nome_do_usuario>/flutter/bin"`
 
 4 - Rode o flutter doctor para verificar se possui alguma pendência da instalação:
 
